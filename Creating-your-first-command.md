@@ -14,7 +14,7 @@ You need the following to create a custom command:
  <summary>Tools:</summary>
 
  - Visual Studio IDE _(preferably edition 2019)_
- - [UniversalUnityHooks](https://github.com/DeathByKorea/UniversalUnityHooks)
+ - [UniversalUnityHooks](https://github.com/UserR00T/UniversalUnityHooks)
 </details>
 
 ___
