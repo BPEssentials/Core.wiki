@@ -13,14 +13,14 @@ You need the following to create a custom command:
 <details>
  <summary>Tools:</summary>
 
- - Visual Studio IDE _(preferably edition 2017)_
+ - Visual Studio IDE _(preferably edition 2019)_
  - [UniversalUnityHooks](https://github.com/DeathByKorea/UniversalUnityHooks)
 </details>
 
 ___
 
 <details>
- <summary>1. Clone or download the development branch. (Expand for screenshot.)</summary>
+ <summary>1. Clone or download the development branch. (Expand for screenshot.) Cloning the repository is highly recommended but for simplicity we're just going to download it this time. Cloning a repository gives you many benefits thus cloning should always be used over downloading.</summary>
 
 ![](https://i.imgur.com/u63h3Yg.png)
 </details>
