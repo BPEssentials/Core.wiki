@@ -76,4 +76,4 @@ namespace BP_Essentials.Commands
 ```
 </details>
 
-7. Now any of the commands you defined in the config command object will invoke your ``Run`` method.
+7. Now any of the commands you defined in the config command object will invoke your ``Run`` method. Make sure to build the DLL and move it to the ``Plugins/`` folder to inject it correctly. You must run ``UniversalUnityHooks.exe`` at least once.
